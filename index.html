@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jhordan Silveira de Borba | Econophysics & Quantum Foundations</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    // Enable class-based dark mode in Tailwind
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased leading-relaxed transition-colors duration-200 scroll-smooth">
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-50 bg-white/85 dark:bg-slate-900/85 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <a href="#top" class="font-bold text-base text-slate-900 dark:text-white tracking-tight hover:opacity-80 transition">
+        Jhordan Silveira de Borba
+      </a>
+      <nav class="flex flex-wrap items-center gap-3 sm:gap-5 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#about" class="hover:text-blue-600 dark:hover:text-blue-400 transition">About</a>
+        <a href="#works" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Works</a>
+        <a href="#notes" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Study Notes</a>
+        <a href="#experience" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Experience</a>
+        <a href="#talks" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Talks &amp; Posters</a>
+        <a href="#certificates" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Certificates</a>
+        <button
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle dark mode"
+          class="px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold hover:bg-slate-100 dark:hover:bg-slate-700 transition cursor-pointer"
+        >
+          Dark mode
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-10">
+
+    <!-- HERO / ABOUT SECTION -->
+    <section id="about" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-sm">
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-2">
+        Jhordan Silveira de Borba
+      </h1>
+      <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 mb-4">
+        Final-year PhD candidate in Physics (UFRGS) &mdash;
+        <span class="font-semibold text-slate-900 dark:text-white">Econophysics &amp; Complex Systems</span>,
+        with an interest in
+        <span class="font-semibold text-violet-700 dark:text-violet-400">Quantum Mechanics Foundations &amp; Quantum Computing</span>.
+      </p>
+
+      <!-- Highlight Badges -->
+      <div class="flex flex-wrap gap-2 mb-5">
+        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300 border border-blue-200/70 dark:border-blue-800/60">
+          PhD Candidate (Final Year) &middot; UFRGS
+        </span>
+        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300 border border-blue-200/70 dark:border-blue-800/60">
+          Econophysics &amp; Inequality
+        </span>
+        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-violet-50 text-violet-700 dark:bg-violet-950/60 dark:text-violet-300 border border-violet-200/70 dark:border-violet-800/60">
+          Quantum Foundations &amp; Computing
+        </span>
+      </div>
+
+      <!-- Bio Paragraphs -->
+      <div class="space-y-3 text-slate-700 dark:text-slate-300 text-sm sm:text-base">
+        <p>
+          I have a degree in physics from the Federal University of Santa Maria (UFSM), where I conducted research in quantum computing and artificial intelligence. During this time, I worked with the Quantum Information and Emergent Phenomena (QIEP) group under the guidance of Dr. Jonas Maziero, developing my undergraduate thesis, &ldquo;Implementation of Machine Learning Techniques in Quantum Computers,&rdquo; supported by grants from CNPq and FAPERGS.
+        </p>
+        <p>
+      <!-- Action Links -->
+      <div class="flex flex-wrap gap-3 mt-6">
+        <a
+          href="mailto:sbjhordan@gmail.com"
+          class="inline-flex items-center px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm transition"
+        >
+          sbjhordan@gmail.com
+        </a>
+        <a
+          href="https://angpisiko.substack.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 text-sm font-semibold transition"
+        >
+          Substack
+        </a>
+        <a
+          href="https://jdansb.github.io/The-Quantum-Foundations-Project/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center px-4 py-2.5 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-sm font-semibold shadow-sm transition"
+        >
+          The Quantum Foundations Project
+        </a>
+        <a
+          href="https://jdansb.github.io/Econophysics/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center px-4 py-2.5 rounded-xl border border-blue-200 dark:border-blue-800 bg-blue-50 dark:bg-blue-950/60 hover:bg-blue-100 dark:hover:bg-blue-900/60 text-blue-700 dark:text-blue-300 text-sm font-semibold transition"
+        >
+          Notes on the Study of Econophysics
+        </a>
+        <a
+          href="https://criticaaeconofisica.wordpress.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 text-sm font-semibold transition"
+        >
+          Blog: Notas de estudo de um econof&iacute;sico
+        </a>
+      </div>
+    </section>
+
+    <!-- COMPLETE WORKS SECTION -->
+    <section id="works" class="space-y-4">
+      <div class="border-b-2 border-slate-200 dark:border-slate-800 pb-2">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Complete Works</h2>
+      </div>
+
+      <!-- Publications List -->
+      <div id="worksList" class="space-y-3">
+        <article class="pub-item bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 border-l-4 border-l-blue-600 dark:border-l-blue-500 rounded-r-xl rounded-l-sm p-4 shadow-sm" data-area="econophysics">
+          <div class="flex flex-wrap items-center gap-2 mb-1">
+            <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold uppercase tracking-wide bg-blue-50 text-blue-700 dark:bg-blue-950/70 dark:text-blue-300">Econophysics</span>
+            <h3 class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Can rising consumption deepen inequality?</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+            Paper published by <em>The European Physical Journal Special Topics</em> (2026, English)
+          </p>
+        </article>
+
+        <article class="pub-item bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 border-l-4 border-l-blue-600 dark:border-l-blue-500 rounded-r-xl rounded-l-sm p-4 shadow-sm" data-area="econophysics">
+          <div class="flex flex-wrap items-center gap-2 mb-1">
+            <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold uppercase tracking-wide bg-blue-50 text-blue-700 dark:bg-blue-950/70 dark:text-blue-300">Econophysics</span>
+            <h3 class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Inequality in a model of capitalist economy</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+            Paper published by <em>Physica A: Statistical Mechanics and its Applications</em> (2025, English)
+          </p>
+        </article>
+
+        <article class="pub-item bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 border-l-4 border-l-violet-600 dark:border-l-violet-500 rounded-r-xl rounded-l-sm p-4 shadow-sm" data-area="quantum">
+          <div class="flex flex-wrap items-center gap-2 mb-1">
+            <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold uppercase tracking-wide bg-violet-50 text-violet-700 dark:bg-violet-950/70 dark:text-violet-300">Quantum</span>
+            <h3 class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Non-binary artificial neuron with phase variation implemented on a quantum computer</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+            Paper published by <em>Ci&ecirc;ncia e Natura</em> (2024, English)
+          </p>
+        </article>
+
+        <article class="pub-item bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 border-l-4 border-l-emerald-600 dark:border-l-emerald-500 rounded-r-xl rounded-l-sm p-4 shadow-sm" data-area="ecology">
+          <div class="flex flex-wrap items-center gap-2 mb-1">
+            <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold uppercase tracking-wide bg-emerald-50 text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-300">Ecology</span>
+            <h3 class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">One predator and two prey: coexistence of pumas, guanacos, and sheep in Patagonia</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+            Master&rsquo;s thesis (2023, Portuguese) &mdash; includes Preprint manuscript (2024, English)
+          </p>
+        </article>
+
+        <article class="pub-item bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 border-l-4 border-l-violet-600 dark:border-l-violet-500 rounded-r-xl rounded-l-sm p-4 shadow-sm" data-area="quantum">
+          <div class="flex flex-wrap items-center gap-2 mb-1">
+            <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold uppercase tracking-wide bg-violet-50 text-violet-700 dark:bg-violet-950/70 dark:text-violet-300">Quantum</span>
+            <h3 class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Hybrid model of the kernel method for quantum computers</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+            Paper published by the <em>Brazilian Journal of Applied Technological Physics</em> (2022, Portuguese)
+          </p>
+        </article>
+
+        <article class="pub-item bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 border-l-4 border-l-violet-600 dark:border-l-violet-500 rounded-r-xl rounded-l-sm p-4 shadow-sm" data-area="quantum">
+          <div class="flex flex-wrap items-center gap-2 mb-1">
+            <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold uppercase tracking-wide bg-violet-50 text-violet-700 dark:bg-violet-950/70 dark:text-violet-300">Quantum</span>
+            <h3 class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Implementation of Machine Learning Techniques in Quantum Computers</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+            Undergraduate thesis (2021, Portuguese)
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- STUDY NOTES & OPEN PROJECTS -->
+    <section id="notes" class="space-y-4">
+      <div class="border-b-2 border-slate-200 dark:border-slate-800 pb-2">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Study Notes &amp; Open Projects</h2>
+      </div>
+      <p class="text-sm text-slate-600 dark:text-slate-400">
+        Proceed with caution; these notes are subject to errors due to the natural learning process. They are the result of personal studies shared in the hope they may be useful to other students.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-3">Current Projects</h3>
+          <ul class="list-disc pl-5 space-y-2.5 text-sm text-slate-700 dark:text-slate-300">
+            <li>
+              <a
+                href="https://jdansb.github.io/The-Quantum-Foundations-Project/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-violet-700 dark:text-violet-400 hover:underline"
+              >
+                The Quantum Foundations Project
+              </a>:
+              Study notes discussing the foundations of quantum mechanics and their potential interpretation, starting with a basic review.
+            </li>
+            <li>
+              <a
+                href="https://jdansb.github.io/Econophysics/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-blue-700 dark:text-blue-400 hover:underline"
+              >
+                Notes on the Study of Econophysics
+              </a>:
+              Study notes on econophysics, with a particular focus on wealth distribution (including a PDF version in Portuguese).
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-3">Completed Projects</h3>
+          <ul class="list-disc pl-5 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+            <li><strong class="text-slate-900 dark:text-white">Ecology Wiki (2022, Portuguese):</strong> Introductory studies investigating mathematical and computational ecological models during master&rsquo;s research.</li>
+            <li><strong class="text-slate-900 dark:text-white">Computational Methods B (2022, Portuguese):</strong> Teaching internship contributions, mainly on numerically solving ordinary differential equations.</li>
+            <li><strong class="text-slate-900 dark:text-white">Partial Solutions Manual &ndash; Herbert B. Goldstein, 3rd ed. (2021, English):</strong> Collective solutions for Classical Mechanics Chapters 1, 2, 8, and 9.</li>
+            <li><strong class="text-slate-900 dark:text-white">Introduction to Quantum Computing (2020, Portuguese):</strong> Expanded introductory notes from undergraduate thesis requiring only the necessary mathematical tools.</li>
+            <li><strong class="text-slate-900 dark:text-white">Introduction to Computational Fluid Dynamics (2017, Portuguese):</strong> Deduction of hydrodynamic equations (classical and statistical approaches), PLUTO tool introduction, and case analyses.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & TRAJECTORY -->
+    <section id="experience" class="space-y-4">
+      <div class="border-b-2 border-slate-200 dark:border-slate-800 pb-2">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Experience &amp; Academic Trajectory</h2>
+      </div>
+
+      <div class="space-y-3">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h3 class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Federal University of Rio Grande do Sul (UFRGS) &mdash; Research (PhD level)</h3>
+            <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">2023 &ndash; current</span>
+          </div>
+          <p class="text-sm text-slate-700 dark:text-slate-300">CAPES scholarship recipient in the Sociophysics, Econophysics, and Complex Networks group. Investigating social structures and inequality in the distribution of wealth and income under capitalism, and how wealth distribution patterns emerge in different countries.</p>
+        </div>
+
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h3 class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Federal University of Rio Grande do Sul (UFRGS) &mdash; Research (Master&rsquo;s level)</h3>
+            <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">2021 &ndash; 2023</span>
+          </div>
+          <p class="text-sm text-slate-700 dark:text-slate-300">CNPq scholarship holder in the Sociophysics, Econophysics, and Complex Networks group. Worked on the Patagonian ecosystem to better understand the dynamics between native fauna species and ecosystem degradation.</p>
+        </div>
+
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h3 class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Federal University of Santa Maria (UFSM) &mdash; Research (Undergraduate level)</h3>
+            <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">2019 &ndash; 2020</span>
+          </div>
+          <p class="text-sm text-slate-700 dark:text-slate-300">Received scholarships from FAPERGS and CNPq. In 2019, worked at the Electronic Structure of Materials Laboratory (LEELMAT) studying modeling and dynamics of the LOXL2 enzyme. In 2020, joined the Quantum Information and Emergent Phenomena (QIEP) group, implementing an artificial intelligence model on quantum computers.</p>
+        </div>
+
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h3 class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Federal University of Rio Grande (FURG) &mdash; Research (Undergraduate level)</h3>
+            <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">2013 &ndash; 2015</span>
+          </div>
+          <p class="text-sm text-slate-700 dark:text-slate-300">Scholarships from FURG, FAPERGS, and CNPq. Began my research career studying particle physics and learning about the research profession.</p>
+        </div>
+      </div>
+
+      <!-- Note on trajectory -->
+      <div class="bg-blue-50/80 dark:bg-blue-950/30 border-l-4 border-blue-600 dark:border-blue-500 rounded-r-xl p-4 sm:p-5 text-sm text-slate-800 dark:text-slate-200">
+        <strong>Note on trajectory:</strong> A depressive episode, which culminated in my autism diagnosis, occurred between my time at FURG and UFSM. Despite this, I completed one and a half years of information technology studies remotely at UNINTER (2016&ndash;2017) and one semester of computational engineering at FURG (2018). Before FURG, I spent one and a half years studying information technology at URCAMP (2011&ndash;2012), completing an internship in computer maintenance. Before that, I briefly attended UNIPAMPA to study physics (2011), where I discovered I wanted to be a researcher&mdash;realizing later that my greatest challenge was social, not educational. I am also currently enrolled in a degree program in Spanish language and literature concurrently with my PhD.
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Academic Highlights (Extras)</h3>
+          <p class="text-sm text-slate-700 dark:text-slate-300">
+            Although I believe we cannot be reduced to grades, I took the Unified Physics Exam (EUF) in 2020 and ranked in the fourth quartile (Q4, top 25%), and obtained the highest grade (A) in all graduate courses. As an autistic person who dealt with depression during undergraduate studies, I consider this an achievement.
+          </p>
+        </div>
+
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Non-profit Experience</h3>
+          <ul class="list-disc pl-5 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+            <li><strong class="text-slate-900 dark:text-white">FURG &mdash; Developer (2018):</strong> Collaborated on the game <em>&Aacute;gua (Water)</em>, rebuilding it for mobile devices to raise children&rsquo;s awareness of the importance of water.</li>
+            <li><strong class="text-slate-900 dark:text-white">FURG &mdash; Undergraduate Researcher (2016):</strong> Collaborated with ASTROFURG (Division of High Energy, D.A.E.), studying hydrodynamic instabilities and managing the cluster.</li>
+            <li><strong class="text-slate-900 dark:text-white">FURG &mdash; Physics Degree Students Union (2014&ndash;2015):</strong> Event organization (first year), then student assistance and social movements (second year).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TALKS & POSTERS -->
+    <section id="talks" class="space-y-4">
+      <div class="border-b-2 border-slate-200 dark:border-slate-800 pb-2">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Talks &amp; Poster Sessions</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+          <div>
+            <h3 class="text-base font-semibold text-slate-900 dark:text-white mb-2">Talks &mdash; National Level</h3>
+            <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-700 dark:text-slate-300">
+              <li><em>Inequality in a model of capitalist economy</em> &mdash; Autumn Meeting Brazilian Physical Society, Bel&eacute;m (2025).</li>
+              <li><em>One predator and two prey: coexistence of pumas, sheep and guanacos in the Patagonia</em> &mdash; IV National Meeting on Statistical Physics, Curitiba (2024).</li>
+              <li><em>Inequality in a model of capitalist economy</em> &mdash; IV National Meeting on Statistical Physics, Curitiba (2024, presented by advisor).</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-base font-semibold text-slate-900 dark:text-white mb-2">Talks &mdash; Local Level</h3>
+            <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-700 dark:text-slate-300">
+              <li><em>Three-species ecosystem in Argentine Patagonia</em> &mdash; XII Workshop in Complexity of Water, Other Liquids and Education, online (2021, Portuguese).</li>
+              <li><em>Implementation of artificial neural networks in quantum computers</em> &mdash; 35th Integrated Academic Journey, UFSM (2020).</li>
+              <li><em>Molecular dynamics and docking of the enzyme Lysyl Oxidase Homolog 2 interaction</em> &mdash; 34th Integrated Academic Journey, UFSM (2019).</li>
+              <li><em>A study on mechanisms of energy loss and particle scattering</em> &mdash; 14th University Production Exhibition, FURG (2015).</li>
+              <li><em>Superluminal Neutrinos and Earth&rsquo;s Motion</em> &mdash; 13th University Production Exhibition, FURG (2014).</li>
+              <li><em>Derivation of the Schr&ouml;dinger Equation in the Feynman Path Integral Formalism</em> &mdash; 13th University Production Exhibition, FURG (2014, co-author, presented by colleague).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+          <div>
+            <h3 class="text-base font-semibold text-slate-900 dark:text-white mb-2">Poster Sessions &mdash; International Level</h3>
+            <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-700 dark:text-slate-300">
+              <li><em>Two-prey-one-predator system: coexistence of sheep, guanaco, and puma in the Patagonia region</em> &mdash; Dynamics Days Latin America and the Caribbean, Argentina (2024).</li>
+              <li><em>Two-prey-one-predator system: coexistence of sheep, guanaco, and puma in the Patagonia region</em> &mdash; NetSci-X, Argentina (2023).</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-base font-semibold text-slate-900 dark:text-white mb-2">Poster Sessions &mdash; National Level</h3>
+            <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-700 dark:text-slate-300">
+              <li><em>One predator and two prey: Coexistence of pumas, guanacos and sheep in Patagonia</em> &mdash; Autumn Meeting Brazilian Physical Society, Bel&eacute;m (2025).</li>
+              <li><em>Three-species ecosystem in Argentine Patagonia</em> &mdash; III Brazilian Meeting on Statistical Physics, online (2021).</li>
+            </ul>
+          </div>
+
+          <div class="bg-blue-50/80 dark:bg-blue-950/30 border-l-4 border-blue-600 dark:border-blue-500 rounded-r-xl p-4 text-sm text-slate-800 dark:text-slate-200">
+            <strong>Note:</strong> I know that academia values oral presentations more than posters, but as someone with autism, social events are especially challenging, and posters are a way to ensure my participation in a slightly less stressful way.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="space-y-4">
+      <div class="border-b-2 border-slate-200 dark:border-slate-800 pb-2">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Certificates &amp; Service</h2>
+      </div>
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm">
+        <ul class="list-disc pl-5 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+          <li>
+            <strong class="text-slate-900 dark:text-white">Public Finance for the SDGs: Introduction</strong> &mdash; UNDP (2026)
+            <ul class="list-circle pl-5 mt-1 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+              <li>Tax &middot; Insurance and Risk Finance &middot; Debt &middot; Budgeting</li>
+            </ul>
+          </li>
+          <li><strong class="text-slate-900 dark:text-white">Best Poster</strong> &mdash; Autumn Meeting Brazilian Physical Society, Bel&eacute;m (2025)</li>
+          <li><strong class="text-slate-900 dark:text-white">Introduction to philosophy: from the pre-Socratics to Sartre</strong> &mdash; Glauber Ataide (2024)</li>
+          <li><strong class="text-slate-900 dark:text-white">Peer Review</strong> &mdash; Journal <em>Ecological Modelling</em> (2024)</li>
+          <li><strong class="text-slate-900 dark:text-white">Proficiency in reading in the English language</strong> &mdash; Federal University of Santa Catarina (2022)</li>
+          <li><strong class="text-slate-900 dark:text-white">Chinese Bridge</strong> &mdash; Hebei Normal University (2021)</li>
+          <li><strong class="text-slate-900 dark:text-white">Chinese for Beginners</strong> &mdash; Peking University (2021)</li>
+          <li><strong class="text-slate-900 dark:text-white">English B2 (CEFR)</strong> &mdash; English Live (2021)</li>
+          <li>
+            <strong class="text-slate-900 dark:text-white">National Meeting of Mathematical Modeling</strong> (2021)
+            <ul class="list-circle pl-5 mt-1 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+              <li>Data Workshop &middot; Compartmental models in complex networks &middot; Deterministic compartmental models &middot; Stochastic growth and compartmental models</li>
+            </ul>
+          </li>
+          <li><strong class="text-slate-900 dark:text-white">Artificial Intelligence</strong> &mdash; Brazilian Center for Physical Research (2021)</li>
+          <li><strong class="text-slate-900 dark:text-white">National Covid-19 Mathematical Modeling Meeting</strong> (2021)</li>
+          <li><strong class="text-slate-900 dark:text-white">Introduction to Hacking and Pentest</strong> &mdash; Solyd (2018)</li>
+          <li><strong class="text-slate-900 dark:text-white">How Google Does Machine Learning</strong> &mdash; Google Cloud (2018)</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-8 px-4 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+    <p>Jhordan Silveira de Borba &middot; <a href="mailto:sbjhordan@gmail.com" class="text-blue-600 dark:text-blue-400 hover:underline">sbjhordan@gmail.com</a></p>
+  </footer>
+
+  <script>
+    // Toggle Dark / Light Mode using Tailwind 'dark' class on <html>
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      themeToggle.textContent = isDark ? 'Light mode' : 'Dark mode';
+    });
+  </script>
+</body>
+</html>
